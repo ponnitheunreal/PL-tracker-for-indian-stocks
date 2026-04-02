@@ -41,24 +41,46 @@ INSTRUCTION_SHEET = "Instructions"
 
 # Default Indian stock symbols (NSE tickers)
 DEFAULT_SYMBOLS = [
+    # Conglomerate
     "RELIANCE",
+    # IT
     "TCS",
     "INFY",
+    "WIPRO",
+    "HCLTECH",
+    "TECHM",
+    "LTIM",
+    "PERSISTENT",
+    "COFORGE",
+    "MPHASIS",
+    # Banks
     "HDFCBANK",
     "ICICIBANK",
-    "HINDUNILVR",
     "SBIN",
-    "BHARTIARTL",
-    "ITC",
     "KOTAKBANK",
-    "LT",
     "AXISBANK",
+    "INDUSINDBK",
+    "PNB",
+    "BANKBARODA",
+    "FEDERALBNK",
+    "IDFCFIRSTB",
+    # FMCG
+    "HINDUNILVR",
+    "ITC",
+    "NESTLEIND",
+    "BRITANNIA",
+    "DABUR",
+    "MARICO",
+    "TATACONSUM",
+    "GODREJCP",
+    "COLPAL",
+    "PIDILITIND",
+    # Consumer / Diversified
+    "BHARTIARTL",
     "ASIANPAINT",
     "MARUTI",
     "TITAN",
-    "WIPRO",
     "ULTRACEMCO",
-    "NESTLEIND",
     "POWERGRID",
     "NTPC",
 ]
